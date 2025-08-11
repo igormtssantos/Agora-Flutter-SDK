@@ -1,0 +1,59 @@
+PODS:
+  - agora_rtc_engine (5.2.0):
+    - AgoraIrisRTC_macOS_Beta (= 3.7.0.3.4)
+    - AgoraRtcEngine_macOS (= 3.7.0.3)
+    - FlutterMacOS
+  - AgoraIrisRTC_macOS_Beta (3.7.0.3.4)
+  - AgoraRtcEngine_macOS (3.7.0.3):
+    - AgoraRtcEngine_macOS/AINS (= 3.7.0.3)
+    - AgoraRtcEngine_macOS/AV1Dec (= 3.7.0.3)
+    - AgoraRtcEngine_macOS/ContentInspect (= 3.7.0.3)
+    - AgoraRtcEngine_macOS/FullAudioFormat (= 3.7.0.3)
+    - AgoraRtcEngine_macOS/ROIEnc (= 3.7.0.3)
+    - AgoraRtcEngine_macOS/RtcBasic (= 3.7.0.3)
+    - AgoraRtcEngine_macOS/SpatialAudio (= 3.7.0.3)
+    - AgoraRtcEngine_macOS/SuperResolution (= 3.7.0.3)
+    - AgoraRtcEngine_macOS/VideoPreprocess (= 3.7.0.3)
+    - AgoraRtcEngine_macOS/VirtualBackground (= 3.7.0.3)
+  - AgoraRtcEngine_macOS/AINS (3.7.0.3)
+  - AgoraRtcEngine_macOS/AV1Dec (3.7.0.3)
+  - AgoraRtcEngine_macOS/ContentInspect (3.7.0.3)
+  - AgoraRtcEngine_macOS/FullAudioFormat (3.7.0.3)
+  - AgoraRtcEngine_macOS/ROIEnc (3.7.0.3)
+  - AgoraRtcEngine_macOS/RtcBasic (3.7.0.3)
+  - AgoraRtcEngine_macOS/SpatialAudio (3.7.0.3)
+  - AgoraRtcEngine_macOS/SuperResolution (3.7.0.3)
+  - AgoraRtcEngine_macOS/VideoPreprocess (3.7.0.3)
+  - AgoraRtcEngine_macOS/VirtualBackground (3.7.0.3)
+  - FlutterMacOS (1.0.0)
+  - path_provider_macos (0.0.1):
+    - FlutterMacOS
+
+DEPENDENCIES:
+  - agora_rtc_engine (from `Flutter/ephemeral/.symlinks/plugins/agora_rtc_engine/macos`)
+  - FlutterMacOS (from `Flutter/ephemeral`)
+  - path_provider_macos (from `Flutter/ephemeral/.symlinks/plugins/path_provider_macos/macos`)
+
+SPEC REPOS:
+  trunk:
+    - AgoraIrisRTC_macOS_Beta
+    - AgoraRtcEngine_macOS
+
+EXTERNAL SOURCES:
+  agora_rtc_engine:
+    :path: Flutter/ephemeral/.symlinks/plugins/agora_rtc_engine/macos
+  FlutterMacOS:
+    :path: Flutter/ephemeral
+  path_provider_macos:
+    :path: Flutter/ephemeral/.symlinks/plugins/path_provider_macos/macos
+
+SPEC CHECKSUMS:
+  agora_rtc_engine: c90e2361dbd32a97ca01cfad9858c63b9c9ea951
+  AgoraIrisRTC_macOS_Beta: ae7e6b80670d7dee819a88a176ee0e9c6030fa1f
+  AgoraRtcEngine_macOS: 53243a1be5db8c3115c0ec761aec903a38e9640a
+  FlutterMacOS: 57701585bf7de1b3fc2bb61f6378d73bbdea8424
+  path_provider_macos: 160cab0d5461f0c0e02995469a98f24bdb9a3f1f
+
+PODFILE CHECKSUM: f7acc5fb29501417dbed817f66edcad694345e76
+
+COCOAPODS: 1.11.3
